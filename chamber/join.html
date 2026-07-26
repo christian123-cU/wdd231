@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the Chamber | Nairobi Chamber of Commerce</title>
+  <meta name="description"
+    content="Apply for membership with the Nairobi Chamber of Commerce. Choose from NP, Bronze, Silver, and Gold membership levels.">
+  <meta name="author" content="David Oduor Ochanda">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Open Graph / Facebook meta -->
+  <meta property="og:title" content="Join the Chamber | Nairobi Chamber of Commerce">
+  <meta property="og:description"
+    content="Apply for membership and grow your business with the Nairobi Chamber of Commerce.">
+  <meta property="og:image" content="https://christian123-cu.github.io/wdd231/chamber/images/nairobi-chamber-logo.svg">
+  <meta property="og:url" content="https://christian123-cu.github.io/wdd231/chamber/join.html">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets: normalize first, then mobile-first small.css, larger.css for wider views,
+       then join.css for content that is specific to this page only -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="stylesheet" href="styles/join.css">
+
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/join.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="branding">
+      <img src="images/nairobi-chamber-logo.svg" alt="Nairobi Chamber of Commerce logo" width="42" height="42">
+      <p class="wordmark">Nairobi Chamber<span>of Commerce</span></p>
+    </div>
+
+    <div class="header-controls">
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">🌙</button>
+      <button id="navToggle" class="nav-toggle" aria-controls="primaryNav" aria-expanded="false"
+        aria-label="Toggle navigation menu">☰</button>
+    </div>
+
+    <nav id="primaryNav" class="primary-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html" aria-current="page">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="join-intro">
+      <h1>Join the Chamber</h1>
+      <p>Become part of a growing network of Nairobi business owners. Fill out the application below, and a member
+        of our team will follow up within two business days.</p>
+    </section>
+
+    <section class="join-layout">
+
+      <!-- Membership application form -->
+      <form class="membership-form" action="thankyou.html" method="get" novalidate>
+        <h2 class="visually-hidden">Membership Application Form</h2>
+
+        <label for="firstName">
+          First Name
+          <input type="text" id="firstName" name="firstName" title="Your first name" required autocomplete="given-name"
+            placeholder="Wanjiru">
+        </label>
+
+        <label for="lastName">
+          Last Name
+          <input type="text" id="lastName" name="lastName" title="Your last name" required autocomplete="family-name"
+            placeholder="Kamau">
+        </label>
+
+        <label for="orgTitle">
+          Organizational Title
+          <input type="text" id="orgTitle" name="orgTitle" title="Your title within your organization"
+            autocomplete="organization-title" pattern="[A-Za-z\s\-]{7,}" placeholder="Operations Manager">
+          <small class="field-hint">Letters, hyphens, and spaces only — minimum 7 characters.</small>
+        </label>
+
+        <label for="email">
+          Email Address
+          <input type="email" id="email" name="email" title="A valid email address we can reach you at" required
+            autocomplete="email" placeholder="wanjiru.kamau@example.com">
+        </label>
+
+        <label for="mobilePhone">
+          Mobile Phone
+          <input type="tel" id="mobilePhone" name="mobilePhone" title="Your mobile phone number" required
+            autocomplete="tel" placeholder="+254 700 123 456">
+        </label>
+
+        <label for="businessName">
+          Business/Organization Name
+          <input type="text" id="businessName" name="businessName" title="The name of your business or organization"
+            required autocomplete="organization" placeholder="Kilimani Bean Roasters">
+        </label>
+
+        <label for="membershipLevel">
+          Membership Level
+          <select id="membershipLevel" name="membershipLevel" title="Choose your membership level" required>
+            <option value="" selected disabled>Select a membership level&hellip;</option>
+            <option value="np">NP Membership</option>
+            <option value="bronze">Bronze Membership</option>
+            <option value="silver">Silver Membership</option>
+            <option value="gold">Gold Membership</option>
+          </select>
+        </label>
+
+        <label for="businessDescription">
+          Business/Organization Description
+          <textarea id="businessDescription" name="businessDescription"
+            title="A short description of your business or organization" rows="4"
+            placeholder="Tell us a little about what you do..."></textarea>
+        </label>
+
+        <input type="hidden" name="timestamp" id="timestamp">
+
+        <input type="submit" value="Submit Application" class="cta-button">
+      </form>
+
+      <!-- Membership level cards -->
+      <aside class="membership-levels" aria-labelledby="levelsHeading">
+        <h2 id="levelsHeading">Membership Levels</h2>
+
+        <div class="level-cards">
+          <article class="level-card level-card--np">
+            <h3>NP Membership</h3>
+            <p>For registered non-profit organizations.</p>
+            <button type="button" class="card-link" aria-haspopup="dialog" data-modal-target="modal-np">Learn
+              more</button>
+          </article>
+
+          <article class="level-card level-card--bronze">
+            <h3>Bronze Membership</h3>
+            <p>An affordable start for small businesses.</p>
+            <button type="button" class="card-link" aria-haspopup="dialog" data-modal-target="modal-bronze">Learn
+              more</button>
+          </article>
+
+          <article class="level-card level-card--silver">
+            <h3>Silver Membership</h3>
+            <p>Expanded visibility and event perks.</p>
+            <button type="button" class="card-link" aria-haspopup="dialog" data-modal-target="modal-silver">Learn
+              more</button>
+          </article>
+
+          <article class="level-card level-card--gold">
+            <h3>Gold Membership</h3>
+            <p>Our top tier — maximum exposure and benefits.</p>
+            <button type="button" class="card-link" aria-haspopup="dialog" data-modal-target="modal-gold">Learn
+              more</button>
+          </article>
+        </div>
+      </aside>
+
+    </section>
+
+    <!-- Membership benefit modals -->
+    <dialog id="modal-np" class="benefits-modal">
+      <button type="button" class="modal-close" aria-label="Close dialog">&times;</button>
+      <h2>NP Membership</h2>
+      <p class="modal-price">Free for registered non-profits</p>
+      <ul>
+        <li>Listing in the online business directory</li>
+        <li>Access to monthly networking breakfasts</li>
+        <li>Invitations to chamber volunteer events</li>
+        <li>Newsletter subscription</li>
+      </ul>
+    </dialog>
+
+    <dialog id="modal-bronze" class="benefits-modal">
+      <button type="button" class="modal-close" aria-label="Close dialog">&times;</button>
+      <h2>Bronze Membership</h2>
+      <p class="modal-price">Entry-level tier</p>
+      <ul>
+        <li>Everything in NP Membership</li>
+        <li>Discounted tickets to chamber events</li>
+        <li>Basic directory listing with logo</li>
+        <li>Access to member-only resources</li>
+      </ul>
+    </dialog>
+
+    <dialog id="modal-silver" class="benefits-modal">
+      <button type="button" class="modal-close" aria-label="Close dialog">&times;</button>
+      <h2>Silver Membership</h2>
+      <p class="modal-price">Growing businesses</p>
+      <ul>
+        <li>Everything in Bronze Membership</li>
+        <li>Featured placement in directory search results</li>
+        <li>One complimentary training workshop per quarter</li>
+        <li>Eligibility for member spotlight on the homepage</li>
+      </ul>
+    </dialog>
+
+    <dialog id="modal-gold" class="benefits-modal">
+      <button type="button" class="modal-close" aria-label="Close dialog">&times;</button>
+      <h2>Gold Membership</h2>
+      <p class="modal-price">Maximum exposure</p>
+      <ul>
+        <li>Everything in Silver Membership</li>
+        <li>Guaranteed homepage spotlight rotation</li>
+        <li>Unlimited free event tickets for staff</li>
+        <li>Priority advertising placement and press mentions</li>
+        <li>Dedicated account contact at the chamber office</li>
+      </ul>
+    </dialog>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <p class="footer-org">Nairobi Chamber of Commerce</p>
+      <address>
+        Kenyatta Avenue, Nairobi CBD<br>
+        Nairobi, Kenya 00100
+      </address>
+      <p><a href="mailto:info@nairobichamber.org">info@nairobichamber.org</a></p>
+      <p><a href="tel:+254205552300">(020) 555-2300</a></p>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="Nairobi Chamber on YouTube">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5l6.3 3.5-6.3 3.5Z" />
+        </svg>
+      </a>
+      <a href="https://x.com" target="_blank" rel="noopener" aria-label="Nairobi Chamber on X (Twitter)">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M18.9 2H22l-7.2 8.2L23 22h-6.6l-5.2-6.6L5.2 22H2l7.7-8.8L1 2h6.7l4.7 6.1L18.9 2Zm-1.2 18h1.7L7.3 4H5.5l12.2 16Z" />
+        </svg>
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="Nairobi Chamber on LinkedIn">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45Z" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="footer-credit">
+      <p>WDD 231 Class Project</p>
+      <p>David Oduor Ochanda</p>
+      <p>&copy; <span id="year"></span> Nairobi Chamber of Commerce</p>
+      <p>Last Modification: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

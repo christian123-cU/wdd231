@@ -1,0 +1,298 @@
+/* =========================================================
+   Nairobi Chamber of Commerce — join.css
+   (join.html + thankyou.html only)
+   Builds on the tokens defined in small.css (colors, fonts,
+   radius, shadow) so this page stays visually consistent with
+   the rest of the site rather than introducing a new palette.
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   Intro
+   --------------------------------------------------------- */
+.join-intro h1 {
+  font-size: 1.7rem;
+  color: var(--color-primary);
+}
+
+.join-intro p {
+  max-width: 60ch;
+}
+
+/* ---------------------------------------------------------
+   Layout: form + cards
+   Mobile-first: cards stack BELOW the form.
+   --------------------------------------------------------- */
+.join-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+/* ---------------------------------------------------------
+   Membership form
+   --------------------------------------------------------- */
+.membership-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 1.25rem;
+}
+
+.membership-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.membership-form input,
+.membership-form select,
+.membership-form textarea {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.membership-form input:focus-visible,
+.membership-form select:focus-visible,
+.membership-form textarea:focus-visible {
+  border-color: var(--color-primary);
+}
+
+.membership-form input:invalid:not(:placeholder-shown),
+.membership-form input:user-invalid {
+  border-color: var(--color-secondary);
+}
+
+.membership-form textarea {
+  resize: vertical;
+  min-height: 6rem;
+}
+
+.field-hint {
+  font-weight: 400;
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+.membership-form .cta-button {
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+/* ---------------------------------------------------------
+   Membership level cards
+   --------------------------------------------------------- */
+.membership-levels h2 {
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.level-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+}
+
+.level-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 1rem;
+  opacity: 0;
+  animation: cardFadeUp 0.6s ease forwards;
+}
+
+/* Staggered entrance animation on initial page load */
+.level-card:nth-child(1) { animation-delay: 0.1s; }
+.level-card:nth-child(2) { animation-delay: 0.3s; }
+.level-card:nth-child(3) { animation-delay: 0.5s; }
+.level-card:nth-child(4) { animation-delay: 0.7s; }
+
+@keyframes cardFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.level-card--np { border-top-color: var(--color-primary); }
+.level-card--bronze { border-top-color: #8a5a2b; }
+.level-card--silver { border-top-color: var(--color-silver); }
+.level-card--gold { border-top-color: var(--color-gold); }
+
+.level-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.level-card p {
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+.level-card .card-link {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.level-card .card-link:hover,
+.level-card .card-link:focus-visible {
+  text-decoration: underline;
+}
+
+/* ---------------------------------------------------------
+   Benefit modals (native <dialog>)
+   --------------------------------------------------------- */
+.benefits-modal {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 1.5rem;
+  max-width: 420px;
+  width: 90vw;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.benefits-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+.benefits-modal h2 {
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.benefits-modal .modal-price {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  margin-bottom: 1rem;
+}
+
+.benefits-modal ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.modal-close {
+  float: right;
+  border: none;
+  background: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--color-text);
+  cursor: pointer;
+  padding: 0.1rem 0.3rem;
+}
+
+.modal-close:hover,
+.modal-close:focus-visible {
+  color: var(--color-secondary);
+}
+
+/* ---------------------------------------------------------
+   Thank you page
+   --------------------------------------------------------- */
+.thankyou-section {
+  max-width: 640px;
+}
+
+.thankyou-section h1 {
+  color: var(--color-primary);
+  font-size: 1.7rem;
+}
+
+.submission-summary {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.summary-row:last-child {
+  border-bottom: none;
+}
+
+.summary-row dt {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.summary-row dd {
+  margin: 0;
+  text-align: right;
+}
+
+/* ---------------------------------------------------------
+   Wider viewports: cards move to the RIGHT of the form
+   --------------------------------------------------------- */
+@media (min-width: 700px) {
+  .join-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .membership-form {
+    flex: 1 1 60%;
+  }
+
+  .membership-levels {
+    flex: 1 1 40%;
+    position: sticky;
+    top: 1rem;
+  }
+
+  .level-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .level-cards {
+    grid-template-columns: 1fr;
+  }
+}

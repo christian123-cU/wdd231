@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Nairobi Chamber of Commerce</title>
+  <meta name="description" content="Thank you for applying to the Nairobi Chamber of Commerce.">
+  <meta name="author" content="David Oduor Ochanda">
+  <meta name="robots" content="noindex">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="stylesheet" href="styles/join.css">
+
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/thankyou.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="branding">
+      <img src="images/nairobi-chamber-logo.svg" alt="Nairobi Chamber of Commerce logo" width="42" height="42">
+      <p class="wordmark">Nairobi Chamber<span>of Commerce</span></p>
+    </div>
+
+    <div class="header-controls">
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">🌙</button>
+      <button id="navToggle" class="nav-toggle" aria-controls="primaryNav" aria-expanded="false"
+        aria-label="Toggle navigation menu">☰</button>
+    </div>
+
+    <nav id="primaryNav" class="primary-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html" aria-current="page">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="thankyou-section">
+      <h1>Thank You for Applying!</h1>
+      <p>We've received your membership application and a member of our team will be in touch within two business
+        days. Here's a summary of what you submitted:</p>
+
+      <dl class="submission-summary">
+        <div class="summary-row">
+          <dt>First Name</dt>
+          <dd id="outFirstName">&mdash;</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Last Name</dt>
+          <dd id="outLastName">&mdash;</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Email</dt>
+          <dd id="outEmail">&mdash;</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Mobile Number</dt>
+          <dd id="outMobilePhone">&mdash;</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Business Name</dt>
+          <dd id="outBusinessName">&mdash;</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Submitted On</dt>
+          <dd id="outTimestamp">&mdash;</dd>
+        </div>
+      </dl>
+
+      <a class="cta-button" href="index.html">Return Home</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-info">
+      <p class="footer-org">Nairobi Chamber of Commerce</p>
+      <address>
+        Kenyatta Avenue, Nairobi CBD<br>
+        Nairobi, Kenya 00100
+      </address>
+      <p><a href="mailto:info@nairobichamber.org">info@nairobichamber.org</a></p>
+      <p><a href="tel:+254205552300">(020) 555-2300</a></p>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="Nairobi Chamber on YouTube">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5l6.3 3.5-6.3 3.5Z" />
+        </svg>
+      </a>
+      <a href="https://x.com" target="_blank" rel="noopener" aria-label="Nairobi Chamber on X (Twitter)">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M18.9 2H22l-7.2 8.2L23 22h-6.6l-5.2-6.6L5.2 22H2l7.7-8.8L1 2h6.7l4.7 6.1L18.9 2Zm-1.2 18h1.7L7.3 4H5.5l12.2 16Z" />
+        </svg>
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="Nairobi Chamber on LinkedIn">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45Z" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="footer-credit">
+      <p>WDD 231 Class Project</p>
+      <p>David Oduor Ochanda</p>
+      <p>&copy; <span id="year"></span> Nairobi Chamber of Commerce</p>
+      <p>Last Modification: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

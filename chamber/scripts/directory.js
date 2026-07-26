@@ -40,7 +40,7 @@ function createMemberCard(member) {
     <img src="images/${member.image}" alt="${member.name} logo" width="64" height="64" loading="lazy">
     <div class="card-body">
       <span class="tier-badge ${tier.className}">${tier.label}</span>
-      <h2>${member.name}</h2>
+      <h3>${member.name}</h3>
       <p class="tagline">${member.tagline}</p>
       <p class="card-meta">${member.category} &middot; Est. ${member.founded}</p>
       <address>${member.address}</address>

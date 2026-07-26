@@ -295,7 +295,7 @@ main {
   object-fit: cover;
 }
 
-.member-card h2 {
+.member-card h3 {
   font-size: 1.05rem;
   margin-bottom: 0.15rem;
 }
