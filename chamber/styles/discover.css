@@ -1,0 +1,312 @@
+/* =========================================================
+   Nairobi Chamber of Commerce — discover.css (discover.html only)
+   Builds on the tokens defined in small.css (colors, fonts,
+   radius, shadow) so this page stays visually consistent with
+   the rest of the site rather than introducing a new palette.
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   Intro
+   --------------------------------------------------------- */
+.discover-intro h1 {
+  font-size: 1.7rem;
+  color: var(--color-primary);
+}
+
+.discover-intro p {
+  max-width: 60ch;
+}
+
+/* ---------------------------------------------------------
+   Last-visit message banner (localStorage)
+   --------------------------------------------------------- */
+.visit-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-gold);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 0.85rem 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.visit-message p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.visit-message.is-hidden {
+  display: none;
+}
+
+.visit-message-close {
+  flex-shrink: 0;
+  border: none;
+  background: none;
+  color: var(--color-text);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.1rem 0.3rem;
+}
+
+.visit-message-close:hover,
+.visit-message-close:focus-visible {
+  color: var(--color-secondary);
+}
+
+/* ---------------------------------------------------------
+   Discover grid — SMALL screens (320px–640px): single column.
+   Every card simply stacks in order; the named areas below are
+   what let the medium/large mosaics reflow the SAME 8 cards
+   into genuinely different shapes, not just more columns.
+   --------------------------------------------------------- */
+.discover-grid {
+  display: grid;
+  gap: 1.1rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "i1"
+    "i2"
+    "i3"
+    "i4"
+    "i5"
+    "i6"
+    "i7"
+    "i8";
+  margin: 1.5rem 0 2rem;
+}
+
+.item-1 { grid-area: i1; }
+.item-2 { grid-area: i2; }
+.item-3 { grid-area: i3; }
+.item-4 { grid-area: i4; }
+.item-5 { grid-area: i5; }
+.item-6 { grid-area: i6; }
+.item-7 { grid-area: i7; }
+.item-8 { grid-area: i8; }
+
+.discover-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.discover-card figure {
+  margin: 0 0 0.75rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.discover-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+
+.discover-card h2 {
+  font-size: 1.05rem;
+  margin-bottom: 0.2rem;
+}
+
+.discover-card address {
+  font-style: normal;
+  font-size: 0.82rem;
+  opacity: 0.8;
+  margin-bottom: 0.4rem;
+}
+
+.discover-card .item-description {
+  font-size: 0.9rem;
+  flex-grow: 1;
+  margin-bottom: 0.75rem;
+}
+
+.discover-card .card-link {
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  background-color: var(--color-secondary);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.discover-card .card-link:hover,
+.discover-card .card-link:focus-visible {
+  background-color: #a30d26;
+}
+
+/* ---------------------------------------------------------
+   MEDIUM screens (641px–1024px): two columns. Item 1 becomes a
+   wide banner card (image beside text), the rest pair up two
+   per row, and item 8 closes the grid as a second banner — a
+   genuinely different arrangement from the mobile stack, not
+   just an extra column.
+   --------------------------------------------------------- */
+@media (min-width: 641px) {
+  .discover-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "i1 i1"
+      "i2 i3"
+      "i4 i5"
+      "i6 i7"
+      "i8 i8";
+  }
+
+  .item-1,
+  .item-8 {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .item-1 figure,
+  .item-8 figure {
+    flex: 0 0 42%;
+    margin-bottom: 0;
+  }
+
+  .item-1 img,
+  .item-8 img {
+    height: 100%;
+    min-height: 150px;
+  }
+
+  .item-1 .discover-card-body,
+  .item-8 .discover-card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+}
+
+/* ---------------------------------------------------------
+   LARGE screens (1025px and above): four-column mosaic. Item 1
+   becomes a large 2x2 feature tile, items 2–5 form a supporting
+   row, and 6–8 anchor the bottom row with item 8 spanning two
+   columns — a magazine-style layout distinct from both the
+   mobile stack and the medium two-column pairing.
+   --------------------------------------------------------- */
+@media (min-width: 1025px) {
+  .discover-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, minmax(190px, auto));
+    grid-template-areas:
+      "i1 i1 i2 i3"
+      "i1 i1 i4 i5"
+      "i6 i7 i8 i8";
+    gap: 1.25rem;
+  }
+
+  .discover-card {
+    height: 100%;
+  }
+
+  .item-1,
+  .item-8 {
+    flex-direction: column;
+  }
+
+  .item-1 figure,
+  .item-8 figure {
+    flex: 0 0 auto;
+    margin-bottom: 0.75rem;
+  }
+
+  .item-1 img,
+  .item-8 img {
+    min-height: auto;
+  }
+
+  .item-1 img {
+    height: 230px;
+  }
+
+  /* Image hover effect — LARGE viewports only, never on mobile */
+  .discover-card img {
+    transition: transform var(--transition-fast), filter var(--transition-fast);
+  }
+
+  .discover-card:hover img {
+    transform: scale(1.06);
+    filter: saturate(1.15);
+  }
+}
+
+/* ---------------------------------------------------------
+   Shared "Learn more" dialog (native <dialog>, matches the
+   membership benefit modals used on join.html)
+   --------------------------------------------------------- */
+.discover-modal {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 1.5rem;
+  max-width: 440px;
+  width: 90vw;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.discover-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+.discover-modal figure {
+  margin: 0 0 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.discover-modal img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.discover-modal h2 {
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.discover-modal address {
+  font-style: normal;
+  font-size: 0.85rem;
+  opacity: 0.75;
+  margin-bottom: 0.75rem;
+}
+
+.discover-modal p {
+  margin: 0;
+}
+
+.discover-modal .modal-close {
+  float: right;
+  border: none;
+  background: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--color-text);
+  cursor: pointer;
+  padding: 0.1rem 0.3rem;
+}
+
+.discover-modal .modal-close:hover,
+.discover-modal .modal-close:focus-visible {
+  color: var(--color-secondary);
+}
