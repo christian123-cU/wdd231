@@ -2,13 +2,13 @@
 /* Palette, type, and layout choices are defined and explained in the plan itself. */
 
 :root {
-  --teal: #0F4D43;
-  --teal-dark: #062B25;
-  --marigold: #C27600;
-  --market-red: #A73434;
+  --teal: #0A3B34;
+  --teal-dark: #031C18;
+  --marigold: #A35E00;
+  --market-red: #8F1D1D;
   --cream: #FFFDF8;
-  --ink: #201A17;
-  --ink-soft: #342A21;
+  --ink: #111111;
+  --ink-soft: #222222;
   --line: #C3B29A;
 
   --font-display: 'Bricolage Grotesque', sans-serif;
@@ -178,7 +178,7 @@ h4 {
 
 p {
   margin: 0 0 12px 0;
-  color: var(--ink-soft);
+  color: #1F1A17;
 }
 
 p:last-child {
@@ -283,11 +283,12 @@ p:last-child {
   font-weight: 700;
   font-size: 0.95rem;
   display: block;
+  color: #111111;
 }
 
 .swatch-info .usage {
   font-size: 0.85rem;
-  color: var(--ink-soft);
+  color: #222222;
   margin: 4px 0 0 0;
 }
 
@@ -379,7 +380,7 @@ p:last-child {
 
 /* ---- Footer ---- */
 footer.site-footer {
-  background: var(--teal-dark);
+  background: #031C18;
   color: #FFFFFF;
   text-align: center;
   padding: 22px 20px;
@@ -388,6 +389,7 @@ footer.site-footer {
 
 footer.site-footer a {
   color: #FFD166;
+  font-weight: 700;
 }
 
 @media (max-width: 640px) {
