@@ -19,11 +19,12 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
     <div class="header-inner">
       <div>
-        <p class="wordmark">Jua<span>Kazi</span> Ideas</p>
+        <div class="wordmark">Jua<span>Kazi</span> Ideas</div>
         <span class="tagline">a plan on paper, before it's a plan online</span>
       </div>
       <nav class="plan-nav" aria-label="Plan sections">
@@ -39,7 +40,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <h1>JuaKazi Ideas Site Plan</h1>
 
     <p class="intro-note">
@@ -51,15 +52,15 @@
 
     <!-- SITE NAME -->
     <section class="plan-section" id="site-name">
-      <span class="eyebrow">01</span>
+      <p class="eyebrow" aria-hidden="true">01</p>
       <h2>Site Name</h2>
       <div class="card name-plate">
-        <p class="big-name">JuaKazi Ideas</p>
+        <div class="big-name">JuaKazi Ideas</div>
         <span class="domain-tag">juakazi.africa</span>
       </div>
       <div class="card" style="margin-top:14px;">
         <p>
-          "Jua Kali" is the well-known Swahili term for Kenya's informal, hands-on
+          <span lang="sw">Jua Kali</span> is the well-known Swahili term for Kenya's informal, hands-on
           economy — artisans, welders, tailors, and hustlers "working under the hot
           sun." Shortening it to <strong>Jua</strong>Kazi ("kazi" meaning work) roots
           the name in real, lived vernacular. Adding "Ideas" signals what the site
@@ -74,7 +75,7 @@
 
     <!-- SITE PURPOSE -->
     <section class="plan-section" id="site-purpose">
-      <span class="eyebrow">02</span>
+      <p class="eyebrow" aria-hidden="true">02</p>
       <h2>Site Purpose</h2>
       <div class="card">
         <p>
@@ -93,7 +94,7 @@
 
     <!-- SCENARIOS -->
     <section class="plan-section" id="scenarios">
-      <span class="eyebrow">03</span>
+      <p class="eyebrow" aria-hidden="true">03</p>
       <h2>Scenarios</h2>
       <ul class="scenario-list">
         <li>I only have a smartphone and no savings — what online hustle can I realistically start this week?</li>
@@ -105,7 +106,7 @@
 
     <!-- COLOR SCHEME -->
     <section class="plan-section" id="colors">
-      <span class="eyebrow">04</span>
+      <p class="eyebrow" aria-hidden="true">04</p>
       <h2>Color Scheme</h2>
       <p>
         The palette borrows from the look of Nairobi's kiosk and market signage — bold,
@@ -157,7 +158,7 @@
 
     <!-- TYPOGRAPHY -->
     <section class="plan-section" id="typography">
-      <span class="eyebrow">05</span>
+      <p class="eyebrow" aria-hidden="true">05</p>
       <h2>Typography</h2>
       <div class="type-sample">
         <span class="label">Display — Bricolage Grotesque</span>
@@ -182,7 +183,7 @@
 
     <!-- WIREFRAME -->
     <section class="plan-section" id="wireframe">
-      <span class="eyebrow">06</span>
+      <p class="eyebrow" aria-hidden="true">06</p>
       <h2>Wireframe</h2>
       <p>
         Structure before styling: header/nav, a hero with one clear call to action,
@@ -190,16 +191,14 @@
         navigation into a hamburger menu and stacks the listings in a single column.
       </p>
       <div class="wireframe-grid">
-        <figure>
-          <img src="wireframe-mobile.svg"
-            alt="Black and white wireframe sketch of the JuaKazi Ideas home page on a small (mobile) viewport, showing a stacked header with hamburger icon, hero section, and three stacked hustle cards.">
-          <figcaption>Small viewport (~375px)</figcaption>
-        </figure>
-        <figure>
-          <img src="wireframe-desktop.svg"
-            alt="Black and white wireframe sketch of the JuaKazi Ideas home page on a large (desktop) viewport, showing a horizontal nav bar, a two-column hero, and a 3x2 grid of hustle cards.">
-          <figcaption>Large viewport (desktop/tablet, ~1200px)</figcaption>
-        </figure>
+        <div class="wireframe-card">
+          <img src="wireframe-mobile.svg" alt="Mobile wireframe for the JuaKazi Ideas home page">
+          <p class="wireframe-caption">Small viewport (~375px)</p>
+        </div>
+        <div class="wireframe-card">
+          <img src="wireframe-desktop.svg" alt="Desktop wireframe for the JuaKazi Ideas home page">
+          <p class="wireframe-caption">Large viewport (desktop/tablet, ~1200px)</p>
+        </div>
       </div>
     </section>
 
