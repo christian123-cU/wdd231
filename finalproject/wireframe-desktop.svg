@@ -3,7 +3,7 @@
 
   <!-- Top bar -->
   <rect x="20" y="16" width="860" height="46"/>
-  <text x="34" y="44" font-size="14" fill="#111" stroke="none" font-weight="bold">HUSTLEHUB</text>
+  <text x="34" y="44" font-size="14" fill="#111" stroke="none" font-weight="bold">JUAKAZI</text>
   <line x1="560" y1="39" x2="620" y2="39"/>
   <line x1="640" y1="39" x2="700" y2="39"/>
   <line x1="720" y1="39" x2="780" y2="39"/>
