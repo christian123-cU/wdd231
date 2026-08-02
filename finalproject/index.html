@@ -1,198 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Site Plan — JuaKazi Ideas | WDD231</title>
-<meta name="description" content="Website project site plan for JuaKazi Ideas, a curated idea bank of realistic online side-hustles and micro-business ideas for underemployed youth.">
-<meta name="author" content="David Oduor (Christian)">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Plan — JuaKazi Ideas | WDD231</title>
+  <meta name="description"
+    content="Website project site plan for JuaKazi Ideas, a curated idea bank of realistic online side-hustles and micro-business ideas for underemployed youth.">
+  <meta name="author" content="David Oduor (Christian)">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Work+Sans:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Work+Sans:wght@400;500;600&family=Caveat:wght@600&display=swap"
+    rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-<header class="site-header">
-  <div class="header-inner">
-    <div>
-      <p class="wordmark">Jua<span>Kazi</span> Ideas</p>
-      <span class="tagline">a plan on paper, before it's a plan online</span>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <p class="wordmark">Jua<span>Kazi</span> Ideas</p>
+        <span class="tagline">a plan on paper, before it's a plan online</span>
+      </div>
+      <nav class="plan-nav" aria-label="Plan sections">
+        <ul>
+          <li><a href="#site-name">Site Name</a></li>
+          <li><a href="#site-purpose">Purpose</a></li>
+          <li><a href="#scenarios">Scenarios</a></li>
+          <li><a href="#colors">Colors</a></li>
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#wireframe">Wireframe</a></li>
+        </ul>
+      </nav>
     </div>
-    <nav class="plan-nav" aria-label="Plan sections">
-      <ul>
-        <li><a href="#site-name">Site Name</a></li>
-        <li><a href="#site-purpose">Purpose</a></li>
-        <li><a href="#scenarios">Scenarios</a></li>
-        <li><a href="#colors">Colors</a></li>
-        <li><a href="#typography">Typography</a></li>
-        <li><a href="#wireframe">Wireframe</a></li>
+  </header>
+
+  <main>
+    <h1>JuaKazi Ideas Site Plan</h1>
+
+    <p class="intro-note">
+      This is my Week 5 site plan for individual website project, <strong>JuaKazi Ideas</strong>.
+      It is a living document — colors, type, and layout may shift slightly as the build
+      progresses in Week 6, but the direction below is what I'm designing and developing toward.
+      This document itself is built using the color scheme and typography chosen for the project.
+    </p>
+
+    <!-- SITE NAME -->
+    <section class="plan-section" id="site-name">
+      <span class="eyebrow">01</span>
+      <h2>Site Name</h2>
+      <div class="card name-plate">
+        <p class="big-name">JuaKazi Ideas</p>
+        <span class="domain-tag">juakazi.africa</span>
+      </div>
+      <div class="card" style="margin-top:14px;">
+        <p>
+          "Jua Kali" is the well-known Swahili term for Kenya's informal, hands-on
+          economy — artisans, welders, tailors, and hustlers "working under the hot
+          sun." Shortening it to <strong>Jua</strong>Kazi ("kazi" meaning work) roots
+          the name in real, lived vernacular. Adding "Ideas" signals what the site
+          actually is: a curated bank of
+          income ideas, not a tracker or a recycled listicle. It reads naturally to
+          the target audience and is easy to say out loud as a recommendation.
+          The optional <code>.africa</code> domain reflects the site's primary
+          audience without limiting it to one country.
+        </p>
+      </div>
+    </section>
+
+    <!-- SITE PURPOSE -->
+    <section class="plan-section" id="site-purpose">
+      <span class="eyebrow">02</span>
+      <h2>Site Purpose</h2>
+      <div class="card">
+        <p>
+          JuaKazi Ideas is a curated idea bank — not an income tracker and not another
+          recycled "50 ways to make money" listicle — for underemployed and unemployed
+          youth who want to earn online but don't know what's realistically available
+          to them. Each entry names its startup cost, the skill it draws on, and the
+          platform to begin on, so a visitor can filter to what actually fits their
+          skills and budget instead of scrolling through generic advice. A short form
+          lets visitors request a personalized match or contribute a hustle they've
+          seen work in their own community, so the bank keeps growing from real,
+          lived experience rather than one person's opinion.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENARIOS -->
+    <section class="plan-section" id="scenarios">
+      <span class="eyebrow">03</span>
+      <h2>Scenarios</h2>
+      <ul class="scenario-list">
+        <li>I only have a smartphone and no savings — what online hustle can I realistically start this week?</li>
+        <li>I'm decent at writing, design, or photography — which platform should I use to find paying gigs?</li>
+        <li>I found a hustle that works but isn't listed on the site — how do I suggest it be added?</li>
+        <li>How much money do I actually need to get started, and what's the one skill I should learn first?</li>
       </ul>
-    </nav>
-  </div>
-</header>
+    </section>
 
-<main>
-
-  <p class="intro-note">
-    This is the Week 5 site plan for my individual website project, <strong>JuaKazi Ideas</strong>.
-    It is a living document — colors, type, and layout may shift slightly as the build
-    progresses in Week 6, but the direction below is what I'm designing and developing toward.
-    This document itself is built using the color scheme and typography chosen for the project.
-  </p>
-
-  <!-- SITE NAME -->
-  <section class="plan-section" id="site-name">
-    <span class="eyebrow">01</span>
-    <h2>Site Name</h2>
-    <div class="card name-plate">
-      <p class="big-name">JuaKazi Ideas</p>
-      <span class="domain-tag">juakazi.africa</span>
-    </div>
-    <div class="card" style="margin-top:14px;">
+    <!-- COLOR SCHEME -->
+    <section class="plan-section" id="colors">
+      <span class="eyebrow">04</span>
+      <h2>Color Scheme</h2>
       <p>
-        "Jua Kali" is the well-known Swahili term for Kenya's informal, hands-on
-        economy — artisans, welders, tailors, and hustlers "working under the hot
-        sun." Shortening it to <strong>Jua</strong>Kazi ("kazi" meaning work) roots
-        the name in real, lived vernacular. Adding "Ideas" signals what the site 
-        actually is: a curated bank of
-        income ideas, not a tracker or a recycled listicle. It reads naturally to
-        the target audience and is easy to say out loud as a recommendation.
-        The optional <code>.africa</code> domain reflects the site's primary
-        audience without limiting it to one country.
+        The palette borrows from the look of Nairobi's kiosk and market signage — bold,
+        hand-painted, and optimistic — rather than a generic tech-startup gradient.
+        It stays warm and grounded, matching a site about resourcefulness rather than
+        hype.
       </p>
-    </div>
-  </section>
+      <div class="swatch-grid">
+        <div class="swatch">
+          <div class="swatch-color" style="background:#1B4B43;"></div>
+          <div class="swatch-info">
+            <span class="hex">#1B4B43 — Deep Teal</span>
+            <p class="usage">Header, navigation bar, section headings, primary buttons. Reads as trustworthy and stable.
+            </p>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#F2A93B;"></div>
+          <div class="swatch-info">
+            <span class="hex">#F2A93B — Marigold</span>
+            <p class="usage">Calls to action, hover states, active nav underline, "sticker" badges. Signals energy and
+              ambition.</p>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#D64545;"></div>
+          <div class="swatch-info">
+            <span class="hex">#D64545 — Market Red</span>
+            <p class="usage">Used sparingly: form validation, "free to start" tags, the small icon markers next to
+              scenario questions.</p>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#FBF3E7; border-bottom:1px solid #D8C9AE;"></div>
+          <div class="swatch-info">
+            <span class="hex">#FBF3E7 — Warm Cream</span>
+            <p class="usage">Page background across the whole site — a paper/ledger tone rather than stark white.</p>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#241F1A;"></div>
+          <div class="swatch-info">
+            <span class="hex">#241F1A — Ink Charcoal</span>
+            <p class="usage">Body text and borders, for a soft-black ink read against the cream background.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- SITE PURPOSE -->
-  <section class="plan-section" id="site-purpose">
-    <span class="eyebrow">02</span>
-    <h2>Site Purpose</h2>
-    <div class="card">
+    <!-- TYPOGRAPHY -->
+    <section class="plan-section" id="typography">
+      <span class="eyebrow">05</span>
+      <h2>Typography</h2>
+      <div class="type-sample">
+        <span class="label">Display — Bricolage Grotesque</span>
+        <p class="display-sample">Turn what you already know into income.</p>
+        <p class="usage">Used for page headings (h1–h3), the site wordmark, and hustle names in the directory. Its
+          slightly irregular, DIY-feeling letterforms echo the "make do with what you have" spirit of a hustle.</p>
+      </div>
+      <div class="type-sample">
+        <span class="label">Body — Work Sans</span>
+        <p class="body-sample">Regular, highly legible text for descriptions, form labels, and the small print
+          underneath each listing — built to stay readable at small sizes on a phone screen, which is how most visitors
+          will read it.</p>
+        <p class="usage">Used for all paragraph text, navigation links, buttons, and form fields.</p>
+      </div>
+      <div class="type-sample">
+        <span class="label">Accent — Caveat</span>
+        <p class="tag-sample">free to start!</p>
+        <p class="usage">Used sparingly, like a hand-written price tag — on small sticker badges and the site tagline.
+          Never used for body copy or anything that needs to be quickly scanned.</p>
+      </div>
+    </section>
+
+    <!-- WIREFRAME -->
+    <section class="plan-section" id="wireframe">
+      <span class="eyebrow">06</span>
+      <h2>Wireframe</h2>
       <p>
-        JuaKazi Ideas is a curated idea bank — not an income tracker and not another
-        recycled "50 ways to make money" listicle — for underemployed and unemployed
-        youth who want to earn online but don't know what's realistically available
-        to them. Each entry names its startup cost, the skill it draws on, and the
-        platform to begin on, so a visitor can filter to what actually fits their
-        skills and budget instead of scrolling through generic advice. A short form
-        lets visitors request a personalized match or contribute a hustle they've
-        seen work in their own community, so the bank keeps growing from real,
-        lived experience rather than one person's opinion.
+        Structure before styling: header/nav, a hero with one clear call to action,
+        a grid of hustle listings, and a footer. The small-viewport version collapses
+        navigation into a hamburger menu and stacks the listings in a single column.
       </p>
-    </div>
-  </section>
-
-  <!-- SCENARIOS -->
-  <section class="plan-section" id="scenarios">
-    <span class="eyebrow">03</span>
-    <h2>Scenarios</h2>
-    <ul class="scenario-list">
-      <li>I only have a smartphone and no savings — what online hustle can I realistically start this week?</li>
-      <li>I'm decent at writing, design, or photography — which platform should I use to find paying gigs?</li>
-      <li>I found a hustle that works but isn't listed on the site — how do I suggest it be added?</li>
-      <li>How much money do I actually need to get started, and what's the one skill I should learn first?</li>
-    </ul>
-  </section>
-
-  <!-- COLOR SCHEME -->
-  <section class="plan-section" id="colors">
-    <span class="eyebrow">04</span>
-    <h2>Color Scheme</h2>
-    <p>
-      The palette borrows from the look of Nairobi's kiosk and market signage — bold,
-      hand-painted, and optimistic — rather than a generic tech-startup gradient.
-      It stays warm and grounded, matching a site about resourcefulness rather than
-      hype.
-    </p>
-    <div class="swatch-grid">
-      <div class="swatch">
-        <div class="swatch-color" style="background:#1B4B43;"></div>
-        <div class="swatch-info">
-          <span class="hex">#1B4B43 — Deep Teal</span>
-          <p class="usage">Header, navigation bar, section headings, primary buttons. Reads as trustworthy and stable.</p>
-        </div>
+      <div class="wireframe-grid">
+        <figure>
+          <img src="wireframe-mobile.svg"
+            alt="Black and white wireframe sketch of the JuaKazi Ideas home page on a small (mobile) viewport, showing a stacked header with hamburger icon, hero section, and three stacked hustle cards.">
+          <figcaption>Small viewport (~375px)</figcaption>
+        </figure>
+        <figure>
+          <img src="wireframe-desktop.svg"
+            alt="Black and white wireframe sketch of the JuaKazi Ideas home page on a large (desktop) viewport, showing a horizontal nav bar, a two-column hero, and a 3x2 grid of hustle cards.">
+          <figcaption>Large viewport (desktop/tablet, ~1200px)</figcaption>
+        </figure>
       </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#F2A93B;"></div>
-        <div class="swatch-info">
-          <span class="hex">#F2A93B — Marigold</span>
-          <p class="usage">Calls to action, hover states, active nav underline, "sticker" badges. Signals energy and ambition.</p>
-        </div>
-      </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#D64545;"></div>
-        <div class="swatch-info">
-          <span class="hex">#D64545 — Market Red</span>
-          <p class="usage">Used sparingly: form validation, "free to start" tags, the small icon markers next to scenario questions.</p>
-        </div>
-      </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#FBF3E7; border-bottom:1px solid #D8C9AE;"></div>
-        <div class="swatch-info">
-          <span class="hex">#FBF3E7 — Warm Cream</span>
-          <p class="usage">Page background across the whole site — a paper/ledger tone rather than stark white.</p>
-        </div>
-      </div>
-      <div class="swatch">
-        <div class="swatch-color" style="background:#241F1A;"></div>
-        <div class="swatch-info">
-          <span class="hex">#241F1A — Ink Charcoal</span>
-          <p class="usage">Body text and borders, for a soft-black ink read against the cream background.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TYPOGRAPHY -->
-  <section class="plan-section" id="typography">
-    <span class="eyebrow">05</span>
-    <h2>Typography</h2>
-    <div class="type-sample">
-      <span class="label">Display — Bricolage Grotesque</span>
-      <p class="display-sample">Turn what you already know into income.</p>
-      <p class="usage">Used for page headings (h1–h3), the site wordmark, and hustle names in the directory. Its slightly irregular, DIY-feeling letterforms echo the "make do with what you have" spirit of a hustle.</p>
-    </div>
-    <div class="type-sample">
-      <span class="label">Body — Work Sans</span>
-      <p class="body-sample">Regular, highly legible text for descriptions, form labels, and the small print underneath each listing — built to stay readable at small sizes on a phone screen, which is how most visitors will read it.</p>
-      <p class="usage">Used for all paragraph text, navigation links, buttons, and form fields.</p>
-    </div>
-    <div class="type-sample">
-      <span class="label">Accent — Caveat</span>
-      <p class="tag-sample">free to start!</p>
-      <p class="usage">Used sparingly, like a hand-written price tag — on small sticker badges and the site tagline. Never used for body copy or anything that needs to be quickly scanned.</p>
-    </div>
-  </section>
+  </main>
 
-  <!-- WIREFRAME -->
-  <section class="plan-section" id="wireframe">
-    <span class="eyebrow">06</span>
-    <h2>Wireframe</h2>
-    <p>
-      Structure before styling: header/nav, a hero with one clear call to action,
-      a grid of hustle listings, and a footer. The small-viewport version collapses
-      navigation into a hamburger menu and stacks the listings in a single column.
-    </p>
-    <div class="wireframe-grid">
-      <figure>
-        <img src="wireframe-mobile.svg" alt="Black and white wireframe sketch of the JuaKazi Ideas home page on a small (mobile) viewport, showing a stacked header with hamburger icon, hero section, and three stacked hustle cards.">
-        <figcaption>Small viewport (~375px)</figcaption>
-      </figure>
-      <figure>
-        <img src="wireframe-desktop.svg" alt="Black and white wireframe sketch of the JuaKazi Ideas home page on a large (desktop) viewport, showing a horizontal nav bar, a two-column hero, and a 3x2 grid of hustle cards.">
-        <figcaption>Large viewport (desktop/tablet, ~1200px)</figcaption>
-      </figure>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <p>JuaKazi Ideas — Individual Website Project Site Plan · David Oduor (Christian) · WDD231</p>
-</footer>
+  <footer class="site-footer">
+    <p>JuaKazi Ideas — Individual Website Project Site Plan · David Oduor (Christian) · WDD231</p>
+  </footer>
 
 </body>
+
 </html>
