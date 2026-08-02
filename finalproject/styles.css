@@ -1,0 +1,346 @@
+/* ===== JuaKazi Ideas — Site Plan Document ===== */
+/* Palette, type, and layout choices are defined and explained in the plan itself. */
+
+:root {
+  --teal: #1B4B43;
+  --teal-dark: #0F332D;
+  --marigold: #F2A93B;
+  --market-red: #D64545;
+  --cream: #FBF3E7;
+  --ink: #241F1A;
+  --ink-soft: #4A423A;
+  --line: #D8C9AE;
+
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-body: 'Work Sans', sans-serif;
+  --font-tag: 'Caveat', cursive;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  background-image:
+    repeating-linear-gradient(180deg, transparent, transparent 34px, rgba(36,31,26,0.05) 35px);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.55;
+}
+
+a { color: var(--teal); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--market-red); outline-offset: 2px; }
+
+/* ---- Header / nav ---- */
+header.site-header {
+  background: var(--teal);
+  color: var(--cream);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 0 var(--marigold);
+}
+
+.header-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+  margin: 0;
+  color: var(--cream);
+}
+
+.wordmark span { color: var(--marigold); }
+
+.tagline {
+  font-family: var(--font-tag);
+  font-size: 1.15rem;
+  color: var(--marigold);
+  margin: -4px 0 0 0;
+  display: block;
+}
+
+nav.plan-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0;
+  padding: 0;
+}
+
+nav.plan-nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 4px 2px;
+  border-bottom: 2px solid transparent;
+}
+
+nav.plan-nav a:hover,
+nav.plan-nav a:focus-visible {
+  border-bottom-color: var(--marigold);
+}
+
+/* ---- Layout ---- */
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 24px 60px;
+}
+
+.intro-note {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--marigold);
+  padding: 16px 20px;
+  border-radius: 4px;
+  margin-bottom: 40px;
+}
+
+section.plan-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 90px;
+}
+
+.eyebrow {
+  font-family: var(--font-tag);
+  color: var(--market-red);
+  font-size: 1.1rem;
+  margin: 0 0 -6px 0;
+  display: block;
+}
+
+h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--teal);
+  margin: 4px 0 18px 0;
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--teal);
+  display: inline-block;
+}
+
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--teal-dark);
+  margin: 0 0 6px 0;
+}
+
+p { margin: 0 0 12px 0; color: var(--ink-soft); }
+p:last-child { margin-bottom: 0; }
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 20px 22px;
+}
+
+/* ---- Site name ---- */
+.name-plate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+.name-plate .big-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2rem;
+  color: var(--teal);
+  margin: 0;
+}
+
+.domain-tag {
+  font-family: var(--font-tag);
+  background: var(--marigold);
+  color: var(--teal-dark);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+
+/* ---- Scenarios ---- */
+.scenario-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.scenario-list li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px 18px;
+  position: relative;
+  padding-left: 44px;
+}
+
+.scenario-list li::before {
+  content: "?";
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--cream);
+  background: var(--market-red);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 10px;
+  top: 12px;
+  font-size: 0.9rem;
+}
+
+/* ---- Color scheme ---- */
+.swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.swatch {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.swatch-color {
+  height: 64px;
+}
+
+.swatch-info {
+  padding: 10px 14px;
+}
+
+.swatch-info .hex {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: block;
+}
+
+.swatch-info .usage {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin: 4px 0 0 0;
+}
+
+/* ---- Typography samples ---- */
+.type-sample {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+}
+
+.type-sample .label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--market-red);
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.type-sample .display-sample {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: var(--teal);
+  margin: 0 0 6px 0;
+}
+
+.type-sample .body-sample {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--ink);
+  margin: 0 0 6px 0;
+}
+
+.type-sample .tag-sample {
+  font-family: var(--font-tag);
+  font-size: 1.5rem;
+  color: var(--market-red);
+  margin: 0;
+}
+
+.type-sample .usage {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin-top: 8px;
+  border-top: 1px dashed var(--line);
+  padding-top: 8px;
+}
+
+/* ---- Wireframes ---- */
+.wireframe-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 720px) {
+  .wireframe-grid { grid-template-columns: 1fr 2fr; align-items: start; }
+}
+
+figure {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px;
+}
+
+figure img { width: 100%; height: auto; display: block; }
+
+figcaption {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--teal);
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* ---- Footer ---- */
+footer.site-footer {
+  background: var(--teal-dark);
+  color: var(--cream);
+  text-align: center;
+  padding: 22px 20px;
+  font-size: 0.85rem;
+}
+
+footer.site-footer a { color: var(--marigold); }
+
+@media (max-width: 640px) {
+  h2 { font-size: 1.3rem; }
+  .name-plate .big-name { font-size: 1.5rem; }
+}

@@ -7,7 +7,7 @@
 // ---- Configuration --------------------------------------------
 // OpenWeatherMap API key (free tier — Current Weather Data + 5 Day/3 Hour
 // Forecast endpoints used below are both included in the free plan).
-const OPENWEATHER_API_KEY = "YOUR_OPENWEATHERMAP_API_KEY";
+const OPENWEATHER_API_KEY = window.OPENWEATHER_CONFIG?.apiKey || "YOUR_OPENWEATHERMAP_API_KEY";
 
 // Nairobi, Kenya coordinates
 const CHAMBER_LAT = -1.2921;

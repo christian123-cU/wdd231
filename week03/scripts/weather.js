@@ -8,7 +8,7 @@ const lat = -1.29;
 const lon = 36.82;
 
 // TODO: replace YOUR_API_KEY_HERE with your own OpenWeatherMap appid
-const apiKey = 'YOUR_OPENWEATHERMAP_API_KEY';
+const apiKey = window.OPENWEATHER_CONFIG?.apiKey || 'YOUR_OPENWEATHERMAP_API_KEY';
 
 const url = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=imperial&appid=${apiKey}`;
 
