@@ -381,14 +381,20 @@ p:last-child {
 /* ---- Footer ---- */
 footer.site-footer {
   background: #031C18;
-  color: #FFFFFF;
+  color: #FFFFFF !important;
   text-align: center;
   padding: 22px 20px;
   font-size: 0.85rem;
 }
 
+footer.site-footer,
+footer.site-footer p,
 footer.site-footer a {
-  color: #FFD166;
+  color: #FFFFFF !important;
+}
+
+footer.site-footer a {
+  text-decoration: underline;
   font-weight: 700;
 }
 
