@@ -3,7 +3,7 @@
 
 :root {
   --teal: #0F4D43;
-  --teal-dark: #09352F;
+  --teal-dark: #062B25;
   --marigold: #C27600;
   --market-red: #A73434;
   --cream: #FFFDF8;
@@ -83,18 +83,18 @@ header.site-header {
   font-size: 1.4rem;
   letter-spacing: 0.02em;
   margin: 0;
-  color: var(--cream);
+  color: #FFFFFF;
   line-height: 1.2;
 }
 
 .wordmark span {
-  color: var(--marigold);
+  color: #FFD166;
 }
 
 .tagline {
   font-family: var(--font-tag);
   font-size: 1.15rem;
-  color: var(--marigold);
+  color: #FFF3C7;
   margin: -4px 0 0 0;
   display: block;
 }
@@ -374,14 +374,14 @@ p:last-child {
 /* ---- Footer ---- */
 footer.site-footer {
   background: var(--teal-dark);
-  color: var(--cream);
+  color: #FFF8E8;
   text-align: center;
   padding: 22px 20px;
   font-size: 0.85rem;
 }
 
 footer.site-footer a {
-  color: var(--marigold);
+  color: #FFD166;
 }
 
 @media (max-width: 640px) {
