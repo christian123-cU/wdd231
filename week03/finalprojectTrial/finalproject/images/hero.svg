@@ -1,0 +1,35 @@
+<svg viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle">
+<title id="heroTitle">Illustration of a person holding a phone, surrounded by icons representing writing, design, tech, and local micro-business ideas</title>
+<circle cx="240" cy="205" r="165" fill="#F2A93B" opacity="0.18"/>
+
+<!-- floating idea tags -->
+<g>
+  <rect x="40" y="60" width="70" height="70" rx="14" fill="#0A3B34"/>
+  <path d="M62 108 L67 92 L88 71 L98 81 L77 102 Z" fill="none" stroke="#FFD166" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g>
+  <rect x="360" y="40" width="70" height="70" rx="14" fill="#8F1D1D"/>
+  <rect x="376" y="58" width="38" height="24" rx="2" fill="none" stroke="#FFFDF8" stroke-width="3"/>
+  <path d="M370 96 H420 L416 90 H378 Z" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g>
+  <rect x="370" y="250" width="70" height="70" rx="14" fill="#F2A93B"/>
+  <path d="M383 262 L389 254 H417 L423 262 Z" fill="none" stroke="#0A3B34" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M383 262 V302 H423 V262" fill="none" stroke="#0A3B34" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g>
+  <rect x="30" y="260" width="70" height="70" rx="14" fill="#0A3B34"/>
+  <path d="M50 300 C50 290 58 284 68 284" fill="none" stroke="#FFD166" stroke-width="3" stroke-linecap="round"/>
+  <path d="M78 268 L88 278 L66 300 L54 302 L56 290 Z" fill="none" stroke="#FFD166" stroke-width="3" stroke-linejoin="round"/>
+</g>
+
+<!-- person -->
+<circle cx="240" cy="150" r="34" fill="#241F1A"/>
+<path d="M180 340 C180 270 200 240 240 240 C280 240 300 270 300 340 Z" fill="#0A3B34"/>
+<rect x="205" y="255" width="70" height="55" rx="10" fill="#F2A93B"/>
+
+<!-- phone -->
+<rect x="222" y="225" width="36" height="58" rx="6" fill="#FFFDF8" stroke="#241F1A" stroke-width="3"/>
+<circle cx="240" cy="270" r="2.5" fill="#241F1A"/>
+<rect x="228" y="234" width="24" height="26" fill="#F2A93B"/>
+</svg>

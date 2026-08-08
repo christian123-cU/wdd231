@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Started | JuaKazi Ideas</title>
+  <meta name="description" content="Request a personalized hustle match or submit a side-hustle idea you've seen work, to JuaKazi Ideas.">
+  <meta name="author" content="David Oduor">
+
+  <meta property="og:title" content="Get Started — JuaKazi Ideas">
+  <meta property="og:description" content="Request a personalized hustle match or submit a hustle idea to the directory.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="wordmark">Jua<span>Kazi</span> Ideas</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="ideas.html">Browse Ideas</a></li>
+          <li><a href="contact.html">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">get started</span>
+        <h1>Tell us what you're working with</h1>
+        <p class="lead" style="max-width:60ch; color:var(--ink-soft); margin-bottom:28px;">Request a personalized hustle match, or submit an idea you've seen work in your own community — either way, this helps the directory stay grounded in real experience.</p>
+
+        <form class="form-card" id="requestForm" novalidate>
+
+          <div class="form-row" id="nameField">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+            <p class="error-text">Please enter your name.</p>
+          </div>
+
+          <div class="form-row" id="emailField">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+            <p class="error-text">Please enter a valid email address.</p>
+          </div>
+
+          <div class="form-row" id="skillField">
+            <label for="skill">Your strongest skill</label>
+            <select id="skill" name="skill" required>
+              <option value="">Choose one…</option>
+              <option value="Writing">Writing</option>
+              <option value="Design">Design</option>
+              <option value="Tech">Tech / coding</option>
+              <option value="Teaching">Teaching / tutoring</option>
+              <option value="Sales">Sales / customer service</option>
+              <option value="Photography">Photography / video</option>
+              <option value="Other">Other</option>
+            </select>
+            <p class="error-text">Please select your strongest skill.</p>
+          </div>
+
+          <fieldset id="budgetField">
+            <legend>Starting budget</legend>
+            <div class="radio-row">
+              <label><input type="radio" name="budget" value="KES 0" required> KES 0</label>
+              <label><input type="radio" name="budget" value="Under KES 5,000"> Under KES 5,000</label>
+              <label><input type="radio" name="budget" value="KES 5,000+"> KES 5,000+</label>
+            </div>
+            <p class="error-text">Please choose a starting budget.</p>
+          </fieldset>
+
+          <fieldset id="typeField">
+            <legend>What do you need?</legend>
+            <div class="radio-row">
+              <label><input type="radio" name="type" value="suggest" required> Suggest a hustle for me</label>
+              <label><input type="radio" name="type" value="submit"> I want to submit a hustle idea</label>
+            </div>
+            <p class="error-text">Please choose what you need.</p>
+          </fieldset>
+
+          <div class="form-row" id="messageField">
+            <label for="message">Tell us more</label>
+            <textarea id="message" name="message" required placeholder="Your interests and time available, or details of the hustle you're submitting…"></textarea>
+            <p class="error-text">Tell us a little more so we can help.</p>
+          </div>
+
+          <button type="submit" class="btn btn-secondary">Send request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>JuaKazi Ideas</h3>
+        <p>A curated bank of realistic online side-hustles and micro-business ideas for underemployed youth.</p>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="ideas.html">Browse Ideas</a></li>
+          <li><a href="contact.html">Get Started</a></li>
+          <li><a href="attributions.html">Attributions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="#" id="videoLink">Video walkthrough (link coming soon)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> JuaKazi Ideas — David Oduor, WDD231 Individual Website Project.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="scripts/nav.js"></script>
+  <script type="module" src="scripts/form.js"></script>
+</body>
+</html>
