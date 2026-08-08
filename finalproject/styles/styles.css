@@ -401,14 +401,47 @@ nav.main-nav a[aria-current="page"] {
 .modal-box dt { font-weight: 700; color: var(--teal); }
 .modal-box dd { margin: 0; color: var(--ink-soft); }
 
+/* ---------- Contact / confirmation page layout ---------- */
+.contact-layout {
+  display: grid;
+  gap: 28px;
+  align-items: start;
+}
+@media (min-width: 860px) {
+  .contact-layout { grid-template-columns: 1.6fr 1fr; }
+}
+
+.tips-card {
+  background: var(--teal);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 24px;
+  position: sticky;
+  top: 88px;
+}
+.tips-card h2 { color: var(--white); font-size: 1.05rem; }
+.tips-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.tips-list li { font-size: 0.9rem; color: #EDE6D8; }
+.tips-list li strong { color: var(--marigold-bright); display: block; margin-bottom: 2px; }
+.tips-list a { color: var(--marigold-bright); }
+
 /* ---------- Forms ---------- */
 .form-card {
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 28px;
-  max-width: 640px;
 }
+
+.form-grid-2 {
+  display: grid;
+  gap: 0 20px;
+}
+@media (min-width: 560px) {
+  .form-grid-2 { grid-template-columns: 1fr 1fr; }
+}
+.form-grid-2 fieldset { margin-bottom: 18px; }
+.radio-row-stacked { flex-direction: column; gap: 8px; }
 .form-row { margin-bottom: 18px; }
 .form-row label {
   display: block;
@@ -447,13 +480,19 @@ legend { font-weight: 600; padding: 0 6px; font-size: 0.92rem; }
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 30px;
-  max-width: 640px;
+}
+.summary-grid {
+  display: grid;
+  gap: 20px;
+}
+@media (min-width: 560px) {
+  .summary-grid { grid-template-columns: 1fr 1fr; }
 }
 .confirmation-card dl {
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 8px 14px;
-  margin: 18px 0;
+  margin: 0;
   font-size: 0.95rem;
 }
 .confirmation-card dt { font-weight: 700; color: var(--teal); }

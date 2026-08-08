@@ -45,44 +45,50 @@
         <h1>Tell us what you're working with</h1>
         <p class="lead" style="max-width:60ch; color:var(--ink-soft); margin-bottom:28px;">Request a personalized hustle match, or submit an idea you've seen work in your own community — either way, this helps the directory stay grounded in real experience.</p>
 
+        <div class="contact-layout">
+
         <form class="form-card" id="requestForm" novalidate>
 
-          <div class="form-row" id="nameField">
-            <label for="name">Full name</label>
-            <input type="text" id="name" name="name" required autocomplete="name">
-            <p class="error-text">Please enter your name.</p>
-          </div>
-
-          <div class="form-row" id="emailField">
-            <label for="email">Email address</label>
-            <input type="email" id="email" name="email" required autocomplete="email">
-            <p class="error-text">Please enter a valid email address.</p>
-          </div>
-
-          <div class="form-row" id="skillField">
-            <label for="skill">Your strongest skill</label>
-            <select id="skill" name="skill" required>
-              <option value="">Choose one…</option>
-              <option value="Writing">Writing</option>
-              <option value="Design">Design</option>
-              <option value="Tech">Tech / coding</option>
-              <option value="Teaching">Teaching / tutoring</option>
-              <option value="Sales">Sales / customer service</option>
-              <option value="Photography">Photography / video</option>
-              <option value="Other">Other</option>
-            </select>
-            <p class="error-text">Please select your strongest skill.</p>
-          </div>
-
-          <fieldset id="budgetField">
-            <legend>Starting budget</legend>
-            <div class="radio-row">
-              <label><input type="radio" name="budget" value="KES 0" required> KES 0</label>
-              <label><input type="radio" name="budget" value="Under KES 5,000"> Under KES 5,000</label>
-              <label><input type="radio" name="budget" value="KES 5,000+"> KES 5,000+</label>
+          <div class="form-grid-2">
+            <div class="form-row" id="nameField">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+              <p class="error-text">Please enter your name.</p>
             </div>
-            <p class="error-text">Please choose a starting budget.</p>
-          </fieldset>
+
+            <div class="form-row" id="emailField">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+              <p class="error-text">Please enter a valid email address.</p>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row" id="skillField">
+              <label for="skill">Your strongest skill</label>
+              <select id="skill" name="skill" required>
+                <option value="">Choose one…</option>
+                <option value="Writing">Writing</option>
+                <option value="Design">Design</option>
+                <option value="Tech">Tech / coding</option>
+                <option value="Teaching">Teaching / tutoring</option>
+                <option value="Sales">Sales / customer service</option>
+                <option value="Photography">Photography / video</option>
+                <option value="Other">Other</option>
+              </select>
+              <p class="error-text">Please select your strongest skill.</p>
+            </div>
+
+            <fieldset id="budgetField">
+              <legend>Starting budget</legend>
+              <div class="radio-row radio-row-stacked">
+                <label><input type="radio" name="budget" value="KES 0" required> KES 0</label>
+                <label><input type="radio" name="budget" value="Under KES 5,000"> Under KES 5,000</label>
+                <label><input type="radio" name="budget" value="KES 5,000+"> KES 5,000+</label>
+              </div>
+              <p class="error-text">Please choose a starting budget.</p>
+            </fieldset>
+          </div>
 
           <fieldset id="typeField">
             <legend>What do you need?</legend>
@@ -101,6 +107,17 @@
 
           <button type="submit" class="btn btn-secondary">Send request</button>
         </form>
+
+        <aside class="tips-card">
+          <h2>Before you send this</h2>
+          <ul class="tips-list">
+            <li><strong>Asking for a match?</strong> Mention how many hours a week you actually have — not just what you'd like to have.</li>
+            <li><strong>Submitting an idea?</strong> Tell us the real startup cost and where you've seen it work, not just the concept.</li>
+            <li><strong>Response time</strong> is usually a few days — check <a href="ideas.html">the directory</a> in the meantime.</li>
+          </ul>
+        </aside>
+
+        </div>
       </div>
     </section>
   </main>

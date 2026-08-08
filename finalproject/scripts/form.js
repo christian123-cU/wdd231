@@ -1,6 +1,4 @@
 // ---- Contact / request form logic ----
-const SUBMISSION_KEY = 'juakaziSubmission';
-
 const form = document.querySelector('#requestForm');
 
 function showError(fieldWrapper, message) {
@@ -75,6 +73,7 @@ form.addEventListener('submit', (event) => {
 
   if (!validateForm(data)) return;
 
-  localStorage.setItem(SUBMISSION_KEY, JSON.stringify(data));
-  window.location.href = 'form-action.html';
+  // Hand the validated data off to the confirmation page via URL Search Params
+  const params = new URLSearchParams(data);
+  window.location.href = `form-action.html?${params.toString()}`;
 });
