@@ -1,24 +1,32 @@
 <!DOCTYPE html>
 <html lang="en-US">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Get Started | JuaKazi Ideas</title>
-  <meta name="description" content="Request a personalized hustle match or submit a side-hustle idea you've seen work, to JuaKazi Ideas.">
+  <meta name="description"
+    content="Request a personalized hustle match or submit a side-hustle idea you've seen work, to JuaKazi Ideas.">
   <meta name="author" content="David Oduor">
 
   <meta property="og:title" content="Get Started — JuaKazi Ideas">
-  <meta property="og:description" content="Request a personalized hustle match or submit a hustle idea to the directory.">
+  <meta property="og:description"
+    content="Request a personalized hustle match or submit a hustle idea to the directory.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://christian123-cu.github.io/wdd231/finalproject/contact.html">
+  <meta property="og:image" content="https://christian123-cu.github.io/wdd231/finalproject/images/hero.svg">
 
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet">
-
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Caveat:wght@600&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../styles/normalize.css">
   <link rel="stylesheet" href="styles/styles.css">
 </head>
+
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -43,79 +51,85 @@
       <div class="container">
         <span class="eyebrow">get started</span>
         <h1>Tell us what you're working with</h1>
-        <p class="lead" style="max-width:60ch; color:var(--ink-soft); margin-bottom:28px;">Request a personalized hustle match, or submit an idea you've seen work in your own community — either way, this helps the directory stay grounded in real experience.</p>
+        <p class="lead lead-soft lead-margin-bottom">Request a personalized hustle
+          match, or submit an idea you've seen work in your own community — either way, this helps the directory stay
+          grounded in real experience.</p>
 
         <div class="contact-layout">
 
-        <form class="form-card" id="requestForm" novalidate>
+          <form class="form-card" id="requestForm" novalidate>
 
-          <div class="form-grid-2">
-            <div class="form-row" id="nameField">
-              <label for="name">Full name</label>
-              <input type="text" id="name" name="name" required autocomplete="name">
-              <p class="error-text">Please enter your name.</p>
-            </div>
-
-            <div class="form-row" id="emailField">
-              <label for="email">Email address</label>
-              <input type="email" id="email" name="email" required autocomplete="email">
-              <p class="error-text">Please enter a valid email address.</p>
-            </div>
-          </div>
-
-          <div class="form-grid-2">
-            <div class="form-row" id="skillField">
-              <label for="skill">Your strongest skill</label>
-              <select id="skill" name="skill" required>
-                <option value="">Choose one…</option>
-                <option value="Writing">Writing</option>
-                <option value="Design">Design</option>
-                <option value="Tech">Tech / coding</option>
-                <option value="Teaching">Teaching / tutoring</option>
-                <option value="Sales">Sales / customer service</option>
-                <option value="Photography">Photography / video</option>
-                <option value="Other">Other</option>
-              </select>
-              <p class="error-text">Please select your strongest skill.</p>
-            </div>
-
-            <fieldset id="budgetField">
-              <legend>Starting budget</legend>
-              <div class="radio-row radio-row-stacked">
-                <label><input type="radio" name="budget" value="KES 0" required> KES 0</label>
-                <label><input type="radio" name="budget" value="Under KES 5,000"> Under KES 5,000</label>
-                <label><input type="radio" name="budget" value="KES 5,000+"> KES 5,000+</label>
+            <div class="form-grid-2">
+              <div class="form-row" id="nameField">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" required autocomplete="name">
+                <p class="error-text">Please enter your name.</p>
               </div>
-              <p class="error-text">Please choose a starting budget.</p>
-            </fieldset>
-          </div>
 
-          <fieldset id="typeField">
-            <legend>What do you need?</legend>
-            <div class="radio-row">
-              <label><input type="radio" name="type" value="suggest" required> Suggest a hustle for me</label>
-              <label><input type="radio" name="type" value="submit"> I want to submit a hustle idea</label>
+              <div class="form-row" id="emailField">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+                <p class="error-text">Please enter a valid email address.</p>
+              </div>
             </div>
-            <p class="error-text">Please choose what you need.</p>
-          </fieldset>
 
-          <div class="form-row" id="messageField">
-            <label for="message">Tell us more</label>
-            <textarea id="message" name="message" required placeholder="Your interests and time available, or details of the hustle you're submitting…"></textarea>
-            <p class="error-text">Tell us a little more so we can help.</p>
-          </div>
+            <div class="form-grid-2">
+              <div class="form-row" id="skillField">
+                <label for="skill">Your strongest skill</label>
+                <select id="skill" name="skill" required>
+                  <option value="">Choose one…</option>
+                  <option value="Writing">Writing</option>
+                  <option value="Design">Design</option>
+                  <option value="Tech">Tech / coding</option>
+                  <option value="Teaching">Teaching / tutoring</option>
+                  <option value="Sales">Sales / customer service</option>
+                  <option value="Photography">Photography / video</option>
+                  <option value="Other">Other</option>
+                </select>
+                <p class="error-text">Please select your strongest skill.</p>
+              </div>
 
-          <button type="submit" class="btn btn-secondary">Send request</button>
-        </form>
+              <fieldset id="budgetField">
+                <legend>Starting budget</legend>
+                <div class="radio-row radio-row-stacked">
+                  <label><input type="radio" name="budget" value="KES 0" required> KES 0</label>
+                  <label><input type="radio" name="budget" value="Under KES 5,000"> Under KES 5,000</label>
+                  <label><input type="radio" name="budget" value="KES 5,000+"> KES 5,000+</label>
+                </div>
+                <p class="error-text">Please choose a starting budget.</p>
+              </fieldset>
+            </div>
 
-        <aside class="tips-card">
-          <h2>Before you send this</h2>
-          <ul class="tips-list">
-            <li><strong>Asking for a match?</strong> Mention how many hours a week you actually have — not just what you'd like to have.</li>
-            <li><strong>Submitting an idea?</strong> Tell us the real startup cost and where you've seen it work, not just the concept.</li>
-            <li><strong>Response time</strong> is usually a few days — check <a href="ideas.html">the directory</a> in the meantime.</li>
-          </ul>
-        </aside>
+            <fieldset id="typeField">
+              <legend>What do you need?</legend>
+              <div class="radio-row">
+                <label><input type="radio" name="type" value="suggest" required> Suggest a hustle for me</label>
+                <label><input type="radio" name="type" value="submit"> I want to submit a hustle idea</label>
+              </div>
+              <p class="error-text">Please choose what you need.</p>
+            </fieldset>
+
+            <div class="form-row" id="messageField">
+              <label for="message">Tell us more</label>
+              <textarea id="message" name="message" required
+                placeholder="Your interests and time available, or details of the hustle you're submitting…"></textarea>
+              <p class="error-text">Tell us a little more so we can help.</p>
+            </div>
+
+            <button type="submit" class="btn btn-secondary">Send request</button>
+          </form>
+
+          <aside class="tips-card">
+            <h2>Before you send this</h2>
+            <ul class="tips-list">
+              <li><strong>Asking for a match?</strong> Mention how many hours a week you actually have — not just what
+                you'd like to have.</li>
+              <li><strong>Submitting an idea?</strong> Tell us the real startup cost and where you've seen it work, not
+                just the concept.</li>
+              <li><strong>Response time</strong> is usually a few days — check <a href="ideas.html">the directory</a> in
+                the meantime.</li>
+            </ul>
+          </aside>
 
         </div>
       </div>
@@ -140,7 +154,8 @@
       <div>
         <h3>Project</h3>
         <ul>
-          <li><a href="https://www.loom.com/share/9a304abe5a5e4eb286b0fd24f4442662" id="videoLink" target="_blank" rel="noopener">Video walkthrough</a></li>
+          <li><a href="https://www.loom.com/share/9a304abe5a5e4eb286b0fd24f4442662" id="videoLink" target="_blank"
+              rel="noopener">Video walkthrough</a></li>
         </ul>
       </div>
     </div>
@@ -152,4 +167,5 @@
   <script type="module" src="scripts/nav.js"></script>
   <script type="module" src="scripts/form.js"></script>
 </body>
+
 </html>

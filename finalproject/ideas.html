@@ -1,24 +1,32 @@
 <!DOCTYPE html>
 <html lang="en-US">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Browse Hustle Ideas | JuaKazi Ideas</title>
-  <meta name="description" content="Browse and filter a directory of realistic online side-hustles and micro-business ideas by category, and save your favorites.">
+  <meta name="description"
+    content="Browse and filter a directory of realistic online side-hustles and micro-business ideas by category, and save your favorites.">
   <meta name="author" content="David Oduor">
 
   <meta property="og:title" content="Browse Hustle Ideas — JuaKazi Ideas">
-  <meta property="og:description" content="Filter a directory of realistic online side-hustles by category, cost, and skill.">
+  <meta property="og:description"
+    content="Filter a directory of realistic online side-hustles by category, cost, and skill.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://christian123-cu.github.io/wdd231/finalproject/ideas.html">
+  <meta property="og:image" content="https://christian123-cu.github.io/wdd231/finalproject/images/hero.svg">
 
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet">
-
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Caveat:wght@600&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../styles/normalize.css">
   <link rel="stylesheet" href="styles/styles.css">
 </head>
+
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -43,15 +51,16 @@
       <div class="container">
         <span class="eyebrow">the directory</span>
         <h1>Browse hustle ideas</h1>
-        <p class="lead" style="max-width:60ch; color:var(--ink-soft);">Filter by category, or check "saved only" to see the ideas you've bookmarked. Tap "View details" for the full picture before you commit any time.</p>
+        <p class="lead lead-soft">Filter by category, or check "saved only" to see
+          the ideas you've bookmarked. Tap "View details" for the full picture before you commit any time.</p>
 
-        <p id="errorMessage" role="alert" style="color:var(--market-red); font-weight:600;" hidden></p>
+        <p id="errorMessage" role="alert" class="error-message" hidden></p>
 
-        <div class="filter-bar" id="filterBar" aria-label="Filter by category"></div>
+        <div class="filter-bar" id="filterBar" role="group" aria-label="Filter by category"></div>
 
-        <div class="form-row" style="display:flex; align-items:center; gap:8px; max-width:none;">
-          <input type="checkbox" id="savedOnlyToggle" style="width:auto;">
-          <label for="savedOnlyToggle" style="margin:0;">Show only my saved ideas</label>
+        <div class="form-row filter-toggle-row">
+          <input type="checkbox" id="savedOnlyToggle" class="saved-only-toggle">
+          <label for="savedOnlyToggle" class="saved-only-label">Show only my saved ideas</label>
         </div>
 
         <p class="results-meta" id="resultsMeta">Loading ideas…</p>
@@ -74,11 +83,11 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <h3>JuaKazi Ideas</h3>
+        <h2>JuaKazi Ideas</h2>
         <p>A curated bank of realistic online side-hustles and micro-business ideas for underemployed youth.</p>
       </div>
       <div>
-        <h3>Site</h3>
+        <h2>Site</h2>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="ideas.html">Browse Ideas</a></li>
@@ -87,9 +96,10 @@
         </ul>
       </div>
       <div>
-        <h3>Project</h3>
+        <h2>Project</h2>
         <ul>
-          <li><a href="https://www.loom.com/share/9a304abe5a5e4eb286b0fd24f4442662" id="videoLink" target="_blank" rel="noopener">Video walkthrough</a></li>
+          <li><a href="https://www.loom.com/share/9a304abe5a5e4eb286b0fd24f4442662" id="videoLink" target="_blank"
+              rel="noopener">Video walkthrough</a></li>
         </ul>
       </div>
     </div>
@@ -101,4 +111,5 @@
   <script type="module" src="scripts/nav.js"></script>
   <script type="module" src="scripts/ideas.js"></script>
 </body>
+
 </html>
